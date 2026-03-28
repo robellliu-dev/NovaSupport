@@ -147,3 +147,9 @@ Special thanks to:
 - Drips Network
 - Soroban community
 - All contributors
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-28
